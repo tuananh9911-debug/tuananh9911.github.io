@@ -1,3 +1,1 @@
-The instructions for this project are in AGENTS.md. Read and follow them.
-
-@AGENTS.md
+Follow AGENTS.md for maintenance of this bilingual static portfolio.
